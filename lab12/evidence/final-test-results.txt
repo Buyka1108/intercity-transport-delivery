@@ -1,0 +1,47 @@
+test_cargo_exact_capacity (test_booking_ai.TestRequestAllowed.test_cargo_exact_capacity) ... ok
+test_excess_cargo_weight (test_booking_ai.TestRequestAllowed.test_excess_cargo_weight) ... ok
+test_insufficient_seats (test_booking_ai.TestRequestAllowed.test_insufficient_seats) ... ok
+test_invalid_available_seats (test_booking_ai.TestRequestAllowed.test_invalid_available_seats) ... ok
+test_invalid_available_weight (test_booking_ai.TestRequestAllowed.test_invalid_available_weight) ... ok
+test_invalid_cargo_weight (test_booking_ai.TestRequestAllowed.test_invalid_cargo_weight) ... ok
+test_invalid_passenger_count (test_booking_ai.TestRequestAllowed.test_invalid_passenger_count) ... ok
+test_invalid_request_type (test_booking_ai.TestRequestAllowed.test_invalid_request_type) ... ok
+test_invalid_route_matched (test_booking_ai.TestRequestAllowed.test_invalid_route_matched) ... ok
+test_invalid_trip_status (test_booking_ai.TestRequestAllowed.test_invalid_trip_status) ... ok
+test_invalid_unused_parameter (test_booking_ai.TestRequestAllowed.test_invalid_unused_parameter) ... ok
+test_large_integer_weight (test_booking_ai.TestRequestAllowed.test_large_integer_weight) ... ok
+test_minimum_passenger (test_booking_ai.TestRequestAllowed.test_minimum_passenger) ... ok
+test_passenger_exact_capacity (test_booking_ai.TestRequestAllowed.test_passenger_exact_capacity) ... ok
+test_small_positive_cargo (test_booking_ai.TestRequestAllowed.test_small_positive_cargo) ... ok
+test_valid_cargo (test_booking_ai.TestRequestAllowed.test_valid_cargo) ... ok
+test_valid_passenger (test_booking_ai.TestRequestAllowed.test_valid_passenger) ... ok
+test_zero_available_seats (test_booking_ai.TestRequestAllowed.test_zero_available_seats) ... ok
+test_zero_available_weight (test_booking_ai.TestRequestAllowed.test_zero_available_weight) ... ok
+test_boolean_passenger (test_booking.TestReviewedBooking.test_boolean_passenger) ... ok
+test_fractional_passenger (test_booking.TestReviewedBooking.test_fractional_passenger) ... ok
+test_infinite_capacity_and_weight (test_booking.TestReviewedBooking.test_infinite_capacity_and_weight) ... ok
+test_string_route (test_booking.TestReviewedBooking.test_string_route) ... ok
+test_cargo_exact_capacity (test_booking_ai.TestRequestAllowed.test_cargo_exact_capacity) ... ok
+test_excess_cargo_weight (test_booking_ai.TestRequestAllowed.test_excess_cargo_weight) ... ok
+test_insufficient_seats (test_booking_ai.TestRequestAllowed.test_insufficient_seats) ... ok
+test_invalid_available_seats (test_booking_ai.TestRequestAllowed.test_invalid_available_seats) ... ok
+test_invalid_available_weight (test_booking_ai.TestRequestAllowed.test_invalid_available_weight) ... ok
+test_invalid_cargo_weight (test_booking_ai.TestRequestAllowed.test_invalid_cargo_weight) ... ok
+test_invalid_passenger_count (test_booking_ai.TestRequestAllowed.test_invalid_passenger_count) ... ok
+test_invalid_request_type (test_booking_ai.TestRequestAllowed.test_invalid_request_type) ... ok
+test_invalid_route_matched (test_booking_ai.TestRequestAllowed.test_invalid_route_matched) ... ok
+test_invalid_trip_status (test_booking_ai.TestRequestAllowed.test_invalid_trip_status) ... ok
+test_invalid_unused_parameter (test_booking_ai.TestRequestAllowed.test_invalid_unused_parameter) ... ok
+test_large_integer_weight (test_booking_ai.TestRequestAllowed.test_large_integer_weight) ... ok
+test_minimum_passenger (test_booking_ai.TestRequestAllowed.test_minimum_passenger) ... ok
+test_passenger_exact_capacity (test_booking_ai.TestRequestAllowed.test_passenger_exact_capacity) ... ok
+test_small_positive_cargo (test_booking_ai.TestRequestAllowed.test_small_positive_cargo) ... ok
+test_valid_cargo (test_booking_ai.TestRequestAllowed.test_valid_cargo) ... ok
+test_valid_passenger (test_booking_ai.TestRequestAllowed.test_valid_passenger) ... ok
+test_zero_available_seats (test_booking_ai.TestRequestAllowed.test_zero_available_seats) ... ok
+test_zero_available_weight (test_booking_ai.TestRequestAllowed.test_zero_available_weight) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 0.003s
+
+OK
