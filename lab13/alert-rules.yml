@@ -1,0 +1,11 @@
+groups:
+  - name: intercity-alerts
+    rules:
+      - alert: HighRequestRate
+        expr: rate(http_requests_total{job="intercity"}[1m]) > 5
+        for: 15s
+        labels:
+          severity: warning
+        annotations:
+          summary: "High HTTP request rate"
+          description: "More than 5 requests per second."
