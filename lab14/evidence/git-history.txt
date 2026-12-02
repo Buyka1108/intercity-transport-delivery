@@ -1,0 +1,36 @@
+7eb2e1d | 2026-12-01 18:52:48 +0800 | bulganmust | Merge pull request #26 from Buyka1108/lab13-monitoring
+48040af | 2026-12-01 18:42:03 +0800 | Bulgan | Complete Lab 13 monitoring with Prometheus and Grafana
+ddfa47c | 2026-12-01 17:01:59 +0800 | Bulgan | Complete Lab 12 AI code review and test validation
+56405a9 | 2026-12-01 15:37:14 +0800 | Bulgan | Add initial AI generated carpool validation
+0f784de | 2026-12-01 15:35:20 +0800 | Bulgan | Add detailed AI prompt and passing unit tests
+b703a21 | 2026-11-10 20:36:17 +0800 | bulganmust | Merge pull request #25 from Buyka1108/docs/lab11-ci-evidence
+68ba628 | 2026-11-10 20:32:32 +0800 | Zolbo | Add Lab 11 CI success screenshot to report
+6292d0b | 2026-11-10 20:27:35 +0800 | bulganmust | Merge pull request #24 from Buyka1108/feature/lab11-analysis
+751045f | 2026-11-10 20:23:45 +0800 | Zolbo | Add Lab 11 static analysis audit evidence and CI checks
+615e17d | 2026-11-10 20:06:08 +0800 | bulganmust | Merge pull request #23 from Buyka1108/feature/lab10-tests
+92d7759 | 2026-11-10 20:04:51 +0800 | Zolbo | Update Lab 10 report and CI evidence with redacted local paths
+8c4395f | 2026-11-10 19:52:50 +0800 | Zolbo | Exclude Python cache files from Lab 10
+ef1eaba | 2026-11-10 19:49:31 +0800 | Zolbo | Add Lab 10 booking tests and integrate with CI
+b2d9d15 | 2026-11-10 19:41:12 +0800 | bulganmust | Merge pull request #22 from Buyka1108/fix/lab9-evidence-name
+36c6471 | 2026-11-10 19:37:51 +0800 | Zolbo | Fix Lab 9 self-healing screenshot filename
+9e36246 | 2026-11-10 19:36:04 +0800 | bulganmust | Merge pull request #21 from Buyka1108/feature/lab9-kubernetes
+d4885d7 | 2026-11-10 19:31:31 +0800 | Zolbo | Add Lab 9 Kubernetes deployment service and self-healing evidence
+277059d | 2026-11-03 17:20:04 +0800 | bulganmust | Merge pull request #20 from Buyka1108/feature/lab8-docker
+51c2d70 | 2026-11-03 15:24:01 +0800 | Zolbo | Update Lab 8 team report with verified Docker and Compose results
+353e566 | 2026-11-03 12:53:27 +0800 | Zolbo | Add Lab 8 Docker app, Compose setup and execution evidence
+c4e98f6 | 2026-10-23 06:51:17 +0800 | bulganmust | Merge pull request #19 from Buyka1108/feature/lab7-ci
+d470276 | 2026-10-23 06:49:24 +0800 | Zolbo | Add Lab 6 report and four team review screenshots
+636ba0e | 2026-10-22 23:30:42 +0800 | Zolbo | Add Lab 7 report and CI success and failure evidence
+bceb034 | 2026-10-22 23:15:39 +0800 | Zolbo | Restore correct test expectation after CI failure demonstration
+023a928 | 2026-10-22 23:09:47 +0800 | Zolbo | Demonstrate CI failure with an incorrect test expectation
+077c845 | 2026-10-22 22:56:24 +0800 | Zolbo | Add Python CI workflow for push and pull requests
+df3c622 | 2026-10-22 22:33:02 +0800 | bulganmust | Merge pull request #18 from Buyka1108/feature/trip-status
+f733204 | 2026-10-22 22:27:49 +0800 | Zolbo | Resolve conflict and preserve seat and OPEN-trip rules
+579b9ad | 2026-10-22 22:23:40 +0800 | bulganmust | Merge pull request #17 from Buyka1108/feature/seat-validation
+f457a77 | 2026-10-22 22:21:02 +0800 | Zolbo | Allow bookings only for OPEN trips
+c224936 | 2026-10-22 22:11:17 +0800 | Zolbo | Validate positive seat counts and available capacity
+8fbb7a8 | 2026-10-22 22:08:38 +0800 | Zolbo | Add Lab 6 branching and review starter
+160258b | 2026-10-06 22:04:15 +0800 | Bbuyk | Add Lab 4 Kanban and Lean
+8f4d7f0 | 2026-09-28 21:57:06 +0800 | Zolbo | Add lab 3 planning and backlog documents
+ea19f5a | 2026-09-16 23:49:44 +0800 | Bbuyk | Лаборатори 2: User Story болон INVEST шинжилгээ нэмэв
+d532cae | 2026-09-16 21:42:26 +0800 | Bbuyk | Add initial project README
