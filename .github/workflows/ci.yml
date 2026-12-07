@@ -1,4 +1,5 @@
-name: Python CI
+
+name: Intercity CI
 
 on: [push, pull_request]
 
@@ -21,11 +22,20 @@ jobs:
       - name: Install Python dependencies
         run: python -m pip install -r lab7/requirements.txt -r lab11/requirements.txt
 
-      - name: Run tests
+      - name: Run Lab 6 and Lab 10 tests
         run: python -m pytest lab6/tests lab10/tests -v
 
-      - name: Run Pylint
+      - name: Run Pylint Quality Gate
         run: python -m pylint --init-hook="import sys; sys.path.insert(0, '.')" lab6/booking.py lab10/tests/test_booking.py
+
+      - name: Setup Python 3.14 for Lab 12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+
+      - name: Run Lab 12 AI-generated tests
+        working-directory: lab12
+        run: python -B -m unittest discover -v
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
