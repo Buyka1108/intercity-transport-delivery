@@ -1,0 +1,12 @@
+INTERCITY - LAB 14 DORA METRICS
+=============================================
+Dataset: Synthetic training data
+Observation period: 30 days
+Total deployments: 15
+Successful deployments: 13
+Failed deployments: 2
+---------------------------------------------
+Deployment Frequency: 3.50 deploys/week
+Lead Time for Changes: 8.00 hours
+Change Failure Rate: 13.33%
+Time to Restore: 3.00 hours
