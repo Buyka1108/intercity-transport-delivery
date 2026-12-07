@@ -1,0 +1,5 @@
+NAME                           IMAGE                     COMMAND                  SERVICE      CREATED              STATUS                        PORTS
+intercity-lab13-app-1          intercity-lab13:compose   "docker-entrypoint.s…"   app          About a minute ago   Up About a minute             127.0.0.1:3013->3000/tcp
+intercity-lab13-grafana-1      grafana/grafana:12.1.0    "/run.sh"                grafana      About a minute ago   Up About a minute             127.0.0.1:3001->3000/tcp
+intercity-lab13-prometheus-1   prom/prometheus:v3.5.0    "/bin/prometheus --c…"   prometheus   About a minute ago   Up About a minute             127.0.0.1:9090->9090/tcp
+intercity-lab13-redis-1        redis:7-alpine            "docker-entrypoint.s…"   redis        About a minute ago   Up About a minute (healthy)   6379/tcp
