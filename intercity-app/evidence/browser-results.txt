@@ -1,0 +1,5 @@
+PASS: Driver created trip
+PASS: Passenger found trip
+PASS: Passenger sent request
+PASS: Driver accepted request
+Browser workflow PASS

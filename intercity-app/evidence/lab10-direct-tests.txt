@@ -1,0 +1,7 @@
+test_open_trip_with_one_seat_is_allowed PASS
+test_open_trip_with_multiple_seats_is_allowed PASS
+test_zero_requested_seats_is_rejected PASS
+test_request_equal_to_capacity_is_allowed PASS
+test_request_one_over_capacity_is_rejected PASS
+test_closed_trip_is_rejected PASS
+6 plain test functions passed (direct execution, not pytest)

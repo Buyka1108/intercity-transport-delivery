@@ -1,0 +1,4 @@
+NAME                                 IMAGE                    COMMAND                  SERVICE      CREATED         STATUS                   PORTS
+intercity-application-app-1          intercity-app:local      "python server.py --…"   app          2 minutes ago   Up 2 minutes (healthy)   127.0.0.1:8080->8080/tcp
+intercity-application-grafana-1      grafana/grafana:12.1.0   "/run.sh"                grafana      2 minutes ago   Up 2 minutes             127.0.0.1:3002->3000/tcp
+intercity-application-prometheus-1   prom/prometheus:v3.5.0   "/bin/prometheus --c…"   prometheus   2 minutes ago   Up 2 minutes             127.0.0.1:9091->9090/tcp

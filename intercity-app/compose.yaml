@@ -1,0 +1,39 @@
+name: intercity-application
+services:
+  app:
+    image: intercity-app:local
+    build:
+      context: ..
+      dockerfile: intercity-app/Dockerfile
+    ports:
+      - "127.0.0.1:8080:8080"
+    environment:
+      SEED_DEMO: "${SEED_DEMO:-0}"
+    volumes:
+      - app-data:/app/data
+  prometheus:
+    profiles: [monitoring]
+    image: prom/prometheus:v3.5.0
+    ports:
+      - "127.0.0.1:9091:9090"
+    volumes:
+      - ./monitoring/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - ./monitoring/alert-rules.yml:/etc/prometheus/alert-rules.yml:ro
+      - prometheus-data:/prometheus
+    depends_on:
+      - app
+  grafana:
+    profiles: [monitoring]
+    image: grafana/grafana:12.1.0
+    ports:
+      - "127.0.0.1:3002:3000"
+    volumes:
+      - ./monitoring/provisioning:/etc/grafana/provisioning:ro
+      - ./monitoring/dashboards:/var/lib/grafana/dashboards:ro
+      - grafana-data:/var/lib/grafana
+    depends_on:
+      - prometheus
+volumes:
+  app-data:
+  prometheus-data:
+  grafana-data:

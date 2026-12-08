@@ -1,0 +1,55 @@
+name: Intercity application CI
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  application:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Labs 6, 10 and 12 validation and application API
+        run: |
+          python -m pip install -r lab7/requirements.txt -r lab11/requirements.txt
+          python -m pytest lab6/tests lab10/tests -v
+          (cd lab12 && python -B -m unittest discover -v)
+          python -B -m unittest discover -s intercity-app/tests -v
+      - name: Lab 11 application quality gate (fatal and error findings)
+        run: |
+          PYTHONPATH=.:intercity-app python -m pylint --disable=all --enable=E,F intercity-app/server.py intercity-app/tools/deploy.py
+          node --check intercity-app/static/app.js
+          node --check intercity-app/static/art.js
+      - name: Lab 8 build actual application
+        run: docker build -t intercity-app:local -f intercity-app/Dockerfile .
+      - name: Start actual app
+        run: |
+          SEED_DEMO=1 docker compose -f intercity-app/compose.yaml up -d --no-build app
+          for i in {1..30}; do curl -fsS http://localhost:8080/health && break; sleep 2; done
+          curl -fsS http://localhost:8080/health
+          curl -fsS http://localhost:8080/metrics
+      - name: Browser integration test
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+          python intercity-app/browser-tests/smoke.py
+      - name: Capture actual application logs
+        if: always()
+        run: |
+          mkdir -p intercity-app/evidence/ci
+          docker compose -f intercity-app/compose.yaml ps > intercity-app/evidence/ci/compose.txt
+          docker compose -f intercity-app/compose.yaml logs --no-color > intercity-app/evidence/ci/logs.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: intercity-application-evidence
+          path: |
+            intercity-app/evidence/ci/
+            intercity-app/evidence/browser/
+      - name: Cleanup
+        if: always()
+        run: docker compose -f intercity-app/compose.yaml down

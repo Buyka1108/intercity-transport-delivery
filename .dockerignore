@@ -1,0 +1,12 @@
+**
+!lab6/
+!lab6/booking.py
+!lab12/
+!lab12/booking.py
+!intercity-app/
+!intercity-app/Dockerfile
+!intercity-app/server.py
+!intercity-app/policy.py
+!intercity-app/seat_policy.py
+!intercity-app/static/
+!intercity-app/static/**

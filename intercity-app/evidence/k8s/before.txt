@@ -1,0 +1,12 @@
+NAME                                 READY   STATUS    RESTARTS   AGE   IP           NODE       NOMINATED NODE   READINESS GATES
+pod/intercity-api-6774fb5c65-85m74   1/1     Running   0          47s   10.244.0.9   minikube   <none>           <none>
+pod/intercity-web-75bfb7d9df-f8qb6   1/1     Running   0          48s   10.244.0.8   minikube   <none>           <none>
+pod/intercity-web-75bfb7d9df-hqn5n   1/1     Running   0          48s   10.244.0.7   minikube   <none>           <none>
+pod/intercity-web-75bfb7d9df-q4std   1/1     Running   0          48s   10.244.0.6   minikube   <none>           <none>
+
+NAME                    TYPE        CLUSTER-IP       EXTERNAL-IP   PORT(S)    AGE   SELECTOR
+service/intercity-api   ClusterIP   10.108.139.45    <none>        8080/TCP   48s   app=intercity-api
+service/intercity-web   ClusterIP   10.110.136.227   <none>        8080/TCP   48s   app=intercity-web
+
+NAME                                   STATUS   VOLUME                                     CAPACITY   ACCESS MODES   STORAGECLASS   VOLUMEATTRIBUTESCLASS   AGE   VOLUMEMODE
+persistentvolumeclaim/intercity-data   Bound    pvc-8e552825-07c6-422e-b1f5-dbae888030f8   1Gi        RWO            standard       <unset>                 48s   Filesystem
