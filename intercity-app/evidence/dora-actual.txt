@@ -1,0 +1,6 @@
+Observed local Compose deployment metrics (30-day rolling window; not production DORA)
+Attempts=1, successful=1, failures=0
+Successful deployments/week=0.23
+Mean commit-to-healthy hours=0.047
+Failed attempt rate=0.00%
+Mean observed recovery proxy hours=N/A
