@@ -1,0 +1,8 @@
+# TYPE http_requests_total counter
+http_requests_total 654
+# TYPE http_request_duration_seconds_sum counter
+http_request_duration_seconds_sum 0.6977325170023505
+# TYPE http_request_duration_seconds_count counter
+http_request_duration_seconds_count 654
+# TYPE http_errors_total counter
+http_errors_total 0

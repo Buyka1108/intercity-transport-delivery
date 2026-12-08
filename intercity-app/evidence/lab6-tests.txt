@@ -1,0 +1,23 @@
+test_invalid_capacity (test_booking_base.SharedRules.test_invalid_capacity) ... ok
+test_invalid_seat_types (test_booking_base.SharedRules.test_invalid_seat_types) ... ok
+test_invalid_status_type (test_booking_base.SharedRules.test_invalid_status_type) ... ok
+test_over_capacity (test_booking_base.SharedRules.test_over_capacity) ... ok
+test_valid_request (test_booking_base.SharedRules.test_valid_request) ... ok
+test_cancelled_negative_seats_rejected (test_combined_policy.CombinedPolicy.test_cancelled_negative_seats_rejected) ... ok
+test_closed_positive_seats_rejected (test_combined_policy.CombinedPolicy.test_closed_positive_seats_rejected) ... ok
+test_open_exact_capacity_accepted (test_combined_policy.CombinedPolicy.test_open_exact_capacity_accepted) ... ok
+test_open_zero_seats_rejected (test_combined_policy.CombinedPolicy.test_open_zero_seats_rejected) ... ok
+test_exact_capacity_accepted (test_seat_validation.SeatValidation.test_exact_capacity_accepted) ... ok
+test_negative_seats_rejected (test_seat_validation.SeatValidation.test_negative_seats_rejected) ... ok
+test_no_available_seats (test_seat_validation.SeatValidation.test_no_available_seats) ... ok
+test_one_seat_over_capacity (test_seat_validation.SeatValidation.test_one_seat_over_capacity) ... ok
+test_zero_seats_rejected (test_seat_validation.SeatValidation.test_zero_seats_rejected) ... ok
+test_cancelled_trip_rejected (test_trip_status.TripStatus.test_cancelled_trip_rejected) ... ok
+test_closed_trip_rejected (test_trip_status.TripStatus.test_closed_trip_rejected) ... ok
+test_open_trip_accepted (test_trip_status.TripStatus.test_open_trip_accepted) ... ok
+test_unknown_status_rejected (test_trip_status.TripStatus.test_unknown_status_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.000s
+
+OK
