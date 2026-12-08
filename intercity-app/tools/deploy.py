@@ -28,15 +28,12 @@ def health():
     except (OSError, ValueError):
         return False
 
-def command(*parts):
-    return subprocess.check_output(parts, cwd=ROOT.parent, text=True).strip()
-
 def deploy():
     # Require a real committed code revision for lead-time attribution.
-    if command("git", "status", "--porcelain", "--", "intercity-app", "lab6/booking.py", "lab12/booking.py"):
+    if subprocess.check_output(["git", "status", "--porcelain", "--", "intercity-app", "lab6/booking.py", "lab12/booking.py"], cwd=ROOT.parent, text=True, shell=False).strip():
         raise SystemExit("Commit the application changes first. No deployment event recorded.")
-    revision=command("git","rev-parse","HEAD")
-    committed=command("git","show","-s","--format=%cI","HEAD")
+    revision=subprocess.check_output(["git","rev-parse","HEAD"], cwd=ROOT.parent, text=True, shell=False).strip()
+    committed=subprocess.check_output(["git","show","-s","--format=%cI","HEAD"], cwd=ROOT.parent, text=True, shell=False).strip()
     start=now()
     event={"revision":revision,"commit_time":committed,"start":start,"environment":"local-compose"}
     try:
@@ -46,7 +43,7 @@ def deploy():
                 # The compose target must actually be running, not another local server.
                 container=subprocess.check_output(["docker","compose","ps","-q","app"],cwd=ROOT,text=True).strip()
                 if container:
-                    probe=subprocess.run(["docker","exec",container,"python","-c","import urllib.request; assert urllib.request.urlopen('http://127.0.0.1:8080/health',timeout=3).status==200"],capture_output=True)
+                    probe=subprocess.run(["docker","compose","exec","-T","app","python","-c","import urllib.request; assert urllib.request.urlopen('http://127.0.0.1:8080/health',timeout=3).status==200"],cwd=ROOT,capture_output=True,shell=False)
                     if probe.returncode==0:
                         event.update(status="SUCCESS",end=now())
                         append(event)
